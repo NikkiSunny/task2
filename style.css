@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+}
+
+.first{
+    color: black;
+    font-size: 20px;
+    text-decoration: none;}
+
+body{
+    background-color: rgb(232, 232, 254);
+}
+    header{
+    height: 40px;
+    background-color: rgb(32, 32, 124);
+}
+.menu{
+    color: aliceblue;
+    padding-right: 15px;
+}
+nav{
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.project{
+    margin-top: 30px;
+    margin-left: 10px;
+    background-color: white;
+    border: 2px solid rgb(237, 233, 233);
+    height: 140px;
+}
+h2{
+    padding-top: 25px;
+    padding-left: 10px;
+    padding-bottom: 15px;
+    color: rgb(39, 39, 152);
+}
+p{
+    padding-bottom: 10px;
+    padding-left: 10px;
+}
+
+.direction{
+    margin-top: 15px;
+    margin-left: 10px;
+    background-color: white;
+    border: 2px solid rgb(237, 233, 233);
+}
+h3{
+    color: rgb(39, 39, 152);
+    padding-left: 10px;
+}
+ol{
+    padding-left: 30px;
+    padding-top: 15px;
+}
+li{
+    padding-bottom: 3px;
+}
+li:last-child{
+    padding-bottom: 15px;
+}
+table{
+    width: 99%;
+    border-collapse: collapse;
+    margin-left: 10px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+td{
+    border: 1px solid rgb(176, 176, 176);
+    height: 30px;
+    padding-left: 10px;
+}
+.cols{
+    background-color: gainsboro;
+    font-weight: bolder;
+}
+
+.galery{
+    margin-top: 15px;
+    margin-left: 10px;
+    background-color: white;
+    border: 2px solid rgb(237, 233, 233);
+}
+img{
+    height: 200px;
+    width: 350px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+ul{
+    padding-left: 30px;
+    padding-top: 10px;
+}
+
+.plan{
+    margin-top: 15px;
+    margin-left: 10px;
+    background-color: white;
+    border: 2px solid rgb(237, 233, 233);
+}
+label{
+    font-weight: bolder;
+    padding-left: 10px;
+}
+#username, #email{
+    width: 99%;
+    height: 30px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    border: 1px solid rgb(176, 176, 176)
+}
+#username:focus{
+    outline: none;
+    box-shadow: 2px 1px 2px rgb(176, 176, 246);
+} #email:focus{
+    outline: none;
+    box-shadow: 2px 1px 2px rgb(176, 176, 246);
+} 
+#comment:focus{
+    outline: none;
+    box-shadow: 2px 1px 2px rgb(176, 176, 246);
+}
+select:focus{
+    outline: none;
+    box-shadow: 2px 1px 2px rgb(176, 176, 246);
+}
+
+select{
+    margin-left:  10px;
+    width: 99%;
+    height: 30px;
+    margin-bottom: 15px;
+    border: 1px solid rgb(176, 176, 176)
+}
+#comment{
+    width: 99%;
+    margin: 5px 0px 10px 10px;
+    border: 1px solid rgb(176, 176, 176)
+}
+#type, #service{
+    width: 99%;
+    padding-left: 10px;
+    padding-bottom: 5px;
+}
+.button{
+    background-color: rgb(64, 64, 173);
+    color: white;
+    height: 35px;
+    width: 150px;
+    border: solid rgb(64, 64, 173);
+    border-radius: 3px;
+    margin: 10px 0px 15px 10px;
+    transition: 1s;
+}
+.button:hover{
+    background-color: rgb(21, 195, 21);
+    transition: 1s;
+    border: solid rgb(21, 195, 21);
+}
+
+.contact{
+    margin-top: 15px;
+    margin-left: 10px;
+    background-color: white;
+    border: 2px solid rgb(237, 233, 233);
+}
+
+footer{
+    background-color: rgb(64, 64, 173);
+    color: rgb(226, 232, 242);
+    text-align: center;
+    margin-top: 50px;
+    height: 70px;
+    padding-top: 25px;
+}
+
+
